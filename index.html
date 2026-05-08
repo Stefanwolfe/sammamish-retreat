@@ -1,0 +1,2124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>25112 SE 17th Street &middot; Above Beaver Lake, Sammamish</title>
+<meta name="description" content="A Northwest retreat on 2.53 wooded acres in Beaver Lake. 4,098 SF, four bedrooms, three and a half baths. Sammamish, Washington.">
+<meta property="og:title" content="25112 SE 17th Street &middot; Sammamish">
+<meta property="og:description" content="A Northwest retreat on 2.53 wooded acres in Beaver Lake. By private appointment.">
+<meta property="og:image" content="images/photos/hero-exterior.jpg">
+<link rel="preload" as="image" href="images/photos/hero-exterior.jpg" fetchpriority="high">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="/favicon-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Tenor+Sans&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  /* moody PNW palette (per editorial-monograph PNW tuning rule) */
+  --paper:        #EDE8DD;
+  --paper-warm:   #E5DFD2;
+  --paper-deep:   #D4CDBC;
+
+  --ink:          #15140F;
+  --ink-soft:     #38322A;
+  --ink-muted:    #6B655B;
+  --ink-faint:    #989283;
+
+  --rule:         #D2CCBC;
+  --rule-soft:    #DCD6C5;
+
+  --accent:       #8B6F47;     /* warm brass */
+  --accent-deep:  #6E5634;
+  --accent-light: #C4956A;
+
+  --steel:        #14110D;
+  --steel-soft:   #25221C;
+
+  --serif:        'Cormorant', 'Garamond', serif;
+  --sans:         'Tenor Sans', sans-serif;
+  --body:         'Outfit', -apple-system, system-ui, sans-serif;
+
+  /* honeywood paper — tight vertical wood grain, pinned to viewport so content scrolls past it */
+  --wood-tex: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='800'%3E%3Cdefs%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.95 0.012' numOctaves='3' stitchTiles='stitch' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 0.32  0 0 0 0 0.22  0 0 0 0 0.10  0 0 0 0.18 0'/%3E%3C/filter%3E%3C/defs%3E%3Crect width='100%25' height='100%25' filter='url(%23grain)'/%3E%3C/svg%3E") repeat fixed;
+  --paper-tex: var(--wood-tex), var(--paper);
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body {
+  font-family: var(--body);
+  font-weight: 300;
+  color: var(--ink);
+  background: var(--paper-tex);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+  line-height: 1.7;
+  position: relative;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: 'kern', 'liga', 'calt';
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  image-rendering: -webkit-optimize-contrast;
+}
+a { color: inherit; text-decoration: none; }
+button { background: none; border: none; cursor: pointer; font: inherit; color: inherit; }
+
+/* primitives */
+.label {
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+.role {
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.italic-title {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(36px, 4.4vw, 60px);
+  line-height: 1.06;
+  color: var(--ink);
+  letter-spacing: 0.005em;
+}
+.body-text {
+  font-family: var(--body);
+  font-weight: 300;
+  font-size: 16.5px;
+  line-height: 1.85;
+  color: var(--ink-soft);
+}
+.explore-link {
+  display: inline-block;
+  margin-top: 36px;
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--ink);
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--ink);
+  transition: letter-spacing 0.5s ease, color 0.5s ease, border-color 0.5s ease;
+}
+.explore-link:hover {
+  letter-spacing: 0.36em;
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.explore-arrow {
+  display: inline-block;
+  margin-left: 6px;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.explore-link:hover .explore-arrow {
+  transform: translateX(8px);
+}
+
+/* reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1.1s ease, transform 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* ============================================================ */
+/* LOADER                                                        */
+/* ============================================================ */
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: var(--paper-tex);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 1s ease;
+}
+.loader.done { opacity: 0; pointer-events: none; }
+.loader.gone { display: none; }
+.loader-mark {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(36px, 5.2vw, 64px);
+  line-height: 1;
+  color: var(--ink);
+  text-align: center;
+  letter-spacing: -0.005em;
+  display: flex;
+  gap: 0.36em;
+  white-space: nowrap;
+}
+.loader-word { display: inline-block; overflow: hidden; line-height: 1; }
+.loader-word span {
+  display: inline-block;
+  transform: translateY(110%);
+  animation: lWord 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.loader-word:nth-child(1) span { animation-delay: 0.10s; }
+.loader-word:nth-child(2) span { animation-delay: 0.30s; }
+.loader-word:nth-child(3) span { animation-delay: 0.50s; }
+@keyframes lWord { to { transform: translateY(0); } }
+.loader-line {
+  width: 0; height: 1px;
+  background: var(--accent);
+  margin-top: 28px;
+  animation: lLine 1.6s cubic-bezier(0.22, 1, 0.36, 1) 0.85s forwards;
+}
+@keyframes lLine { to { width: 96px; } }
+
+/* ============================================================ */
+/* NAV                                                           */
+/* ============================================================ */
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 28px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: background 0.5s ease, padding 0.5s ease, box-shadow 0.5s ease, color 0.5s ease;
+  background: transparent;
+  --nav-text: rgba(237, 232, 221, 0.96);
+  --nav-text-soft: rgba(237, 232, 221, 0.78);
+  --nav-text-accent: #D9B485;
+  --nav-shadow: 0 1px 2px rgba(0,0,0,0.50), 0 2px 12px rgba(0,0,0,0.35);
+}
+.nav.scrolled {
+  background: rgba(237, 232, 221, 0.92);
+  backdrop-filter: saturate(140%) blur(14px);
+  -webkit-backdrop-filter: saturate(140%) blur(14px);
+  padding: 16px 48px;
+  box-shadow: 0 1px 0 var(--rule);
+  --nav-text: var(--ink);
+  --nav-text-soft: var(--ink-soft);
+  --nav-text-accent: var(--accent-deep);
+  --nav-shadow: none;
+}
+.nav-mark {
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--nav-text);
+  text-shadow: var(--nav-shadow);
+  transition: color 0.5s ease, text-shadow 0.5s ease;
+}
+.nav-mark em {
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--nav-text-accent);
+  text-transform: none;
+  padding-left: 6px;
+  transition: color 0.5s ease;
+}
+.nav-links { display: flex; gap: 36px; list-style: none; }
+.nav-links a {
+  position: relative;
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--nav-text-soft);
+  text-shadow: var(--nav-shadow);
+  transition: color 0.3s ease, text-shadow 0.5s ease;
+}
+.nav-links a:hover { color: var(--nav-text-accent); }
+.nav-links a.active { color: var(--nav-text-accent); }
+.nav-links a.active::after {
+  content: '';
+  position: absolute;
+  left: 0; right: 0;
+  bottom: -7px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.7;
+}
+.nav-cta {
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--nav-text);
+  text-shadow: var(--nav-shadow);
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--nav-text);
+  transition: letter-spacing 0.4s ease, color 0.4s ease, border-color 0.4s ease, text-shadow 0.5s ease;
+}
+.nav-cta:hover {
+  letter-spacing: 0.38em;
+  color: var(--nav-text-accent);
+  border-color: var(--nav-text-accent);
+}
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+}
+.nav-toggle span {
+  display: block;
+  width: 22px; height: 1px;
+  background: var(--nav-text);
+  box-shadow: var(--nav-shadow);
+}
+.mobile-menu {
+  position: fixed; inset: 0;
+  z-index: 200;
+  background: var(--paper);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a {
+  font-family: var(--serif);
+  font-size: 26px;
+  font-style: italic;
+  color: var(--ink);
+}
+.mobile-close {
+  position: absolute; top: 28px; right: 36px;
+  background: none; border: none;
+  font-size: 28px; color: var(--ink); cursor: pointer;
+}
+
+/* ============================================================ */
+/* HERO (text-light, image-heavy, no price overlay)              */
+/* ============================================================ */
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 720px;
+  overflow: hidden;
+  background: var(--steel);
+}
+.hero-media { position: absolute; inset: 0; }
+.hero-media img {
+  width: 100%; height: 100%; object-fit: cover;
+  transform: scale(1.08);
+  transition: transform 18s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+.hero.in-view .hero-media img { transform: scale(1); }
+.hero-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to bottom,
+    rgba(15, 14, 10, 0.72) 0%,
+    rgba(15, 14, 10, 0.55) 6%,
+    rgba(15, 14, 10, 0.28) 14%,
+    rgba(15, 14, 10, 0.08) 22%,
+    rgba(15, 14, 10, 0) 50%,
+    rgba(15, 14, 10, 0.18) 70%,
+    rgba(15, 14, 10, 0.62) 100%);
+  pointer-events: none;
+}
+.hero-foot {
+  position: absolute;
+  left: 56px; right: 56px; bottom: 64px;
+  z-index: 2;
+  color: rgba(237, 232, 221, 0.96);
+  text-shadow: 0 1px 2px rgba(0,0,0,0.5), 0 2px 14px rgba(0,0,0,0.35);
+}
+/* loader→hero handoff: hero-foot lines reveal in stagger as loader fades */
+.hero-foot .label,
+.hero-foot-loc {
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 1.2s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.hero.in-view .hero-foot .label {
+  opacity: 1;
+  transform: none;
+  transition-delay: 0.45s;
+}
+.hero.in-view .hero-foot-loc {
+  opacity: 1;
+  transform: none;
+  transition-delay: 0.75s;
+}
+.hero-foot .label {
+  color: rgba(237, 232, 221, 0.84);
+  font-size: 10.5px;
+  letter-spacing: 0.45em;
+}
+.hero-foot-loc {
+  position: relative;
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(22px, 2.4vw, 32px);
+  margin-top: 22px;
+  color: rgba(237, 232, 221, 0.98);
+  letter-spacing: 0.005em;
+}
+/* brass hairline above the hero address — echoes the loader line */
+.hero-foot-loc::before {
+  content: '';
+  position: absolute;
+  top: -10px; left: 0;
+  width: 0; height: 1px;
+  background: var(--accent-light);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.4);
+  transition: width 1.4s cubic-bezier(0.22, 1, 0.36, 1) 1s;
+}
+.hero.in-view .hero-foot-loc::before { width: 56px; }
+
+/* ============================================================ */
+/* OPENING                                                       */
+/* ============================================================ */
+.opening {
+  padding: 180px 48px 110px;
+  background: var(--paper-tex);
+  display: flex;
+  justify-content: center;
+}
+.opening-inner { max-width: 940px; text-align: center; }
+.opening-addr {
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.45em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 44px;
+}
+.opening-title {
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(40px, 5.2vw, 76px);
+  line-height: 1.06;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+  margin-bottom: 56px;
+}
+.opening-title em {
+  font-style: italic;
+  color: var(--ink);
+  font-weight: 400;
+}
+.opening-body {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 300;
+  font-size: clamp(19px, 1.6vw, 24px);
+  line-height: 1.62;
+  color: var(--ink-soft);
+  max-width: 760px;
+  margin: 0 auto;
+  letter-spacing: 0.005em;
+}
+
+/* ============================================================ */
+/* STATS BAR (cream, hairline rule above)                        */
+/* ============================================================ */
+.stats {
+  padding: 0 48px 140px;
+  background: var(--paper-tex);
+}
+.stats-inner {
+  max-width: 920px;
+  margin: 0 auto;
+  padding-top: 56px;
+  border-top: 1px solid var(--rule);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  text-align: center;
+}
+.stat-val {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(30px, 3vw, 42px);
+  line-height: 1;
+  color: var(--ink);
+  margin-bottom: 14px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.005em;
+}
+.stat-val em {
+  font-style: italic;
+  font-weight: 400;
+}
+.stat-lbl {
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+/* ============================================================ */
+/* PLATE                                                         */
+/* ============================================================ */
+.plate {
+  background: var(--paper-tex);
+  padding: 0 48px 140px;
+}
+/* breathing room when a plate follows a dark section */
+.setting + .plate,
+.materials + .plate { padding-top: 110px; }
+.plate-inner { max-width: 1600px; margin: 0 auto; }
+.plate-image {
+  position: relative;
+  overflow: hidden;
+  background: var(--paper-warm);
+  aspect-ratio: 16/9;
+}
+.plate-image img {
+  width: 100%; height: 100%; object-fit: cover;
+  transform: scale(1);
+  transition: transform 2.4s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+.plate-image:hover img { transform: scale(1.06); }
+/* hover: vignette + hairline frame that draws inward from edges */
+.plate-image::before,
+.plate-image::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 1.6s cubic-bezier(0.22, 0.61, 0.36, 1), inset 2.4s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+.plate-image::before {
+  inset: 0;
+  background: radial-gradient(ellipse 90% 90% at 50% 50%, transparent 55%, rgba(15, 14, 10, 0.42) 100%);
+  z-index: 2;
+}
+.plate-image::after {
+  inset: 0;
+  border: 1px solid rgba(237, 232, 221, 0.55);
+  z-index: 3;
+}
+.plate-image:hover::before { opacity: 1; }
+.plate-image:hover::after { opacity: 1; inset: 18px; }
+.plate-caption {
+  padding-top: 22px;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 17px;
+  color: var(--ink-muted);
+  text-align: center;
+  letter-spacing: 0.005em;
+}
+
+/* ============================================================ */
+/* SPLIT                                                         */
+/* ============================================================ */
+.split {
+  padding: 40px 48px 140px;
+  background: var(--paper-tex);
+}
+.split-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 96px;
+  align-items: center;
+}
+.split.reverse .split-inner { grid-template-columns: 1.15fr 1fr; }
+.split.reverse .split-text { order: 2; }
+.split.reverse .split-image { order: 1; }
+.split-text .role { display: block; margin-bottom: 22px; }
+.split-text .italic-title { margin-bottom: 28px; }
+.split-text .body-text + .body-text { margin-top: 16px; }
+.split-image {
+  position: relative;
+  overflow: hidden;
+  background: var(--paper-warm);
+  aspect-ratio: 4/5;
+}
+.split-image.split-image--wide { aspect-ratio: 3/2; }
+.split:has(.split-image--wide) .split-inner { grid-template-columns: 1fr 1.45fr; }
+.split.reverse:has(.split-image--wide) .split-inner { grid-template-columns: 1.45fr 1fr; }
+.split-image img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 1.8s ease;
+}
+.split-image:hover img { transform: scale(1.04); }
+
+/* ============================================================ */
+/* SETTING (replaces Architects — cinematic backdrop)            */
+/* ============================================================ */
+.setting {
+  position: relative;
+  padding: 130px 48px;
+  background: var(--steel);
+  color: rgba(237, 232, 221, 0.96);
+  overflow: hidden;
+}
+.setting-bg { position: absolute; inset: 0; z-index: 0; }
+.setting-bg img {
+  width: 100%; height: 100%; object-fit: cover;
+  object-position: center 55%;
+  transform: scale(1.04);
+  transition: transform 14s ease-out;
+}
+.setting.in-view .setting-bg img { transform: scale(1); }
+.setting::before {
+  content: '';
+  position: absolute; inset: 0;
+  z-index: 1;
+  background:
+    radial-gradient(ellipse 55% 60% at 50% 50%,
+      rgba(15, 14, 10, 0.62) 0%,
+      rgba(15, 14, 10, 0.38) 55%,
+      rgba(15, 14, 10, 0) 92%),
+    linear-gradient(180deg,
+      rgba(15, 14, 10, 0.62) 0%,
+      rgba(15, 14, 10, 0.40) 30%,
+      rgba(15, 14, 10, 0.40) 70%,
+      rgba(15, 14, 10, 0.78) 100%);
+  pointer-events: none;
+}
+.setting-inner {
+  position: relative;
+  max-width: 980px;
+  margin: 0 auto;
+  text-align: center;
+  z-index: 2;
+}
+.setting-eyebrow {
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: rgba(237, 232, 221, 0.78);
+  margin-bottom: 28px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55);
+}
+.setting-title {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-style: italic;
+  font-size: clamp(34px, 4.4vw, 60px);
+  line-height: 1.16;
+  color: rgba(237, 232, 221, 0.98);
+  margin-bottom: 36px;
+  letter-spacing: -0.005em;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45), 0 2px 24px rgba(0, 0, 0, 0.55);
+}
+.setting-title em { color: var(--accent-light); font-style: italic; }
+.setting-body {
+  font-family: var(--body);
+  font-weight: 300;
+  font-size: clamp(15px, 1.2vw, 17px);
+  line-height: 1.85;
+  color: rgba(237, 232, 221, 0.92);
+  max-width: 720px;
+  margin: 0 auto 60px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55), 0 2px 16px rgba(0, 0, 0, 0.5);
+}
+.setting-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 720px;
+  margin: 0 auto;
+  padding-top: 48px;
+  border-top: 1px solid rgba(237, 232, 221, 0.22);
+}
+.setting-stat-val {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(24px, 2.4vw, 32px);
+  color: rgba(237, 232, 221, 0.98);
+  margin-bottom: 10px;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55), 0 2px 14px rgba(0, 0, 0, 0.45);
+}
+.setting-stat-lbl {
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: rgba(237, 232, 221, 0.75);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+}
+
+/* ============================================================ */
+/* MATERIALS (full-bleed cinematic, palette overlaid)            */
+/* ============================================================ */
+.materials {
+  position: relative;
+  padding: 140px 48px;
+  background: var(--steel);
+  color: rgba(237, 232, 221, 0.96);
+  overflow: hidden;
+}
+.materials-bg { position: absolute; inset: 0; z-index: 0; }
+.materials-bg img {
+  width: 100%; height: 100%; object-fit: cover;
+  object-position: center 50%;
+  transform: scale(1.04);
+  transition: transform 14s ease-out;
+}
+.materials.in-view .materials-bg img { transform: scale(1); }
+.materials::before {
+  content: '';
+  position: absolute; inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(105deg,
+      rgba(15, 14, 10, 0.78) 0%,
+      rgba(15, 14, 10, 0.62) 30%,
+      rgba(15, 14, 10, 0.30) 58%,
+      rgba(15, 14, 10, 0.10) 100%),
+    linear-gradient(180deg,
+      rgba(15, 14, 10, 0.30) 0%,
+      rgba(15, 14, 10, 0.05) 30%,
+      rgba(15, 14, 10, 0.05) 70%,
+      rgba(15, 14, 10, 0.40) 100%);
+  pointer-events: none;
+}
+.materials-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 1320px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 560px) 1fr;
+  gap: 64px;
+  align-items: center;
+}
+.materials-text .role {
+  display: block;
+  margin-bottom: 22px;
+  color: var(--accent-light);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55);
+}
+.materials-text .italic-title {
+  margin-bottom: 28px;
+  color: rgba(237, 232, 221, 0.98);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45), 0 2px 24px rgba(0, 0, 0, 0.55);
+}
+.materials-text .italic-title em { color: var(--accent-light); }
+.materials-text > .body-text {
+  color: rgba(237, 232, 221, 0.92);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55), 0 2px 16px rgba(0, 0, 0, 0.5);
+  max-width: 480px;
+}
+
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  perspective: 700px;
+}
+.swatch {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  cursor: default;
+  background: rgba(15, 14, 10, 0.42);
+  backdrop-filter: blur(10px) saturate(140%);
+  -webkit-backdrop-filter: blur(10px) saturate(140%);
+  border: 1px solid rgba(237, 232, 221, 0.14);
+  padding: 0 0 18px;
+  transition: border-color 0.5s ease, background 0.5s ease;
+}
+.swatch:hover {
+  border-color: rgba(237, 232, 221, 0.28);
+  background: rgba(15, 14, 10, 0.56);
+}
+.swatch-color {
+  --tx: 0deg; --ty: 0deg; --lift: 0px; --scale: 1;
+  width: 100%;
+  aspect-ratio: 16/10;
+  background: var(--g);
+  background-size: 240% 240%;
+  background-position: 0% 50%;
+  box-shadow: 0 1px 0 rgba(245, 240, 228, 0.18) inset;
+  animation: swatchDrift 14s ease-in-out infinite;
+  transform: rotateX(var(--tx)) rotateY(var(--ty)) translateY(var(--lift)) scale(var(--scale));
+  transform-style: preserve-3d;
+  transition: box-shadow 0.7s ease;
+  will-change: transform;
+  position: relative;
+  overflow: hidden;
+}
+.swatch-color::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.22) 0%, rgba(255,255,255,0) 38%, rgba(0,0,0,0) 62%, rgba(0,0,0,0.18) 100%);
+  pointer-events: none;
+}
+.swatch:hover .swatch-color {
+  --lift: -2px;
+  --scale: 1.02;
+}
+.swatch:nth-child(1) .swatch-color { animation-delay: 0s; }
+.swatch:nth-child(2) .swatch-color { animation-delay: 1.8s; }
+.swatch:nth-child(3) .swatch-color { animation-delay: 3.6s; }
+@keyframes swatchDrift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+.swatch-meta {
+  padding: 16px 18px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.swatch-name {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 20px;
+  color: rgba(237, 232, 221, 0.98);
+  line-height: 1;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+}
+.swatch-desc {
+  font-family: var(--body);
+  font-weight: 300;
+  font-size: 12px;
+  line-height: 1.55;
+  color: rgba(237, 232, 221, 0.72);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+  letter-spacing: 0.01em;
+}
+
+/* ============================================================ */
+/* GALLERY (drag-scroll carousel)                                */
+/* ============================================================ */
+.gallery {
+  padding: 110px 0 130px;
+  background: var(--paper-tex);
+}
+.gallery-head {
+  max-width: 1480px;
+  margin: 0 auto 48px;
+  padding: 0 48px 28px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--rule);
+}
+.gallery-head .role { display: block; margin-bottom: 14px; }
+.gallery-head .italic-title { margin-bottom: 0; }
+.gallery-meta {
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  text-align: right;
+  line-height: 1.85;
+}
+.gallery-track {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding: 0 48px 12px;
+  scroll-snap-type: x proximity;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  cursor: grab;
+}
+.gallery-track.is-dragging { scroll-snap-type: none; cursor: grabbing; }
+.gallery-track::-webkit-scrollbar { display: none; }
+.gallery-track:active { cursor: grabbing; }
+.gallery-item {
+  flex: 0 0 auto;
+  scroll-snap-align: center;
+  overflow: hidden;
+  position: relative;
+  background: var(--paper-warm);
+}
+.gallery-item.wide { width: min(64vw, 820px); aspect-ratio: 3/2; }
+.gallery-item.tall { width: min(36vw, 460px); aspect-ratio: 2/3; }
+.gallery-item.sq   { width: min(46vw, 560px); aspect-ratio: 5/4; }
+.gallery-item.pano { width: min(80vw, 1100px); aspect-ratio: 16/9; }
+.gallery-item img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 0.9s ease;
+  -webkit-user-drag: none;
+  user-select: none;
+  -webkit-user-select: none;
+  pointer-events: none;
+}
+.gallery-item:hover img { transform: scale(1.03); }
+.gallery-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-top: 28px;
+  padding: 0 48px;
+}
+.gallery-btn {
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--ink);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  transition: background 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+.gallery-btn:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+.gallery-count {
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+}
+.gallery-count #gIdx {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 17px;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+  margin-right: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ============================================================ */
+/* CINEMA (two films side-by-side)                               */
+/* ============================================================ */
+.cinema {
+  padding: 0 48px 140px;
+  background: var(--paper-tex);
+}
+.cinema-head {
+  max-width: 1480px;
+  margin: 0 auto 56px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--rule);
+  padding-top: 96px;
+}
+.cinema-head .role { display: block; margin-bottom: 14px; }
+.cinema-grid {
+  max-width: 1480px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+.film {
+  position: relative;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  background: var(--paper-deep);
+  cursor: pointer;
+}
+.film-poster {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 1s ease, filter 0.9s ease;
+  filter: grayscale(100%) brightness(0.78) contrast(1.02);
+}
+.film:hover .film-poster {
+  transform: scale(1.03);
+  filter: grayscale(0%) brightness(0.95) contrast(1) saturate(1.04);
+}
+.film-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top,
+    rgba(15, 14, 10, 0.72) 0%,
+    rgba(15, 14, 10, 0.10) 60%,
+    rgba(15, 14, 10, 0.30) 100%);
+  pointer-events: none;
+}
+.film-meta {
+  position: absolute;
+  top: 22px; left: 24px;
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.36em;
+  text-transform: uppercase;
+  color: rgba(237, 232, 221, 0.84);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.film-meta-num { color: var(--accent-light); }
+.film-foot {
+  position: absolute;
+  bottom: 24px; left: 24px; right: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 18px;
+}
+.film-title {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(22px, 2.4vw, 30px);
+  line-height: 1;
+  color: rgba(237, 232, 221, 0.98);
+}
+.film-runtime {
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: rgba(237, 232, 221, 0.7);
+}
+.film-play {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 84px; height: 84px;
+  border: 1px solid rgba(237, 232, 221, 0.55);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: rgba(237, 232, 221, 0.96);
+  background: rgba(20, 18, 12, 0.18);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  transition: transform 0.4s ease, background 0.4s ease, border-color 0.4s ease;
+  cursor: pointer;
+  animation: filmPulse 3.6s ease-out infinite;
+}
+@keyframes filmPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(237, 232, 221, 0.18); }
+  60%      { box-shadow: 0 0 0 16px rgba(237, 232, 221, 0); }
+}
+.film:hover .film-play {
+  transform: translate(-50%, -50%) scale(1.06);
+  background: rgba(139, 111, 71, 0.18);
+  border-color: var(--accent-light);
+  animation-play-state: paused;
+}
+.film-frame { position: absolute; inset: 0; display: none; }
+.film-frame iframe { width: 100%; height: 100%; border: 0; }
+.film.playing .film-frame { display: block; }
+.film.playing .film-poster,
+.film.playing .film-overlay,
+.film.playing .film-meta,
+.film.playing .film-foot,
+.film.playing .film-play { display: none; }
+
+/* ============================================================ */
+/* LOCATION                                                      */
+/* ============================================================ */
+.location {
+  padding: 140px 48px;
+  background: var(--paper-tex);
+}
+.location-inner { max-width: 1320px; margin: 0 auto; }
+.location-head { text-align: center; margin-bottom: 64px; }
+.location-head .role { display: block; margin-bottom: 22px; }
+.location-head .italic-title { margin-bottom: 28px; }
+.location-text {
+  max-width: 720px;
+  margin: 0 auto 56px;
+  text-align: center;
+}
+.location-text .body-text { font-size: 17px; }
+.map {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 21/9;
+  overflow: hidden;
+  background: var(--paper-warm);
+}
+.map iframe {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  border: 0;
+  filter: sepia(38%) saturate(72%) hue-rotate(-8deg) brightness(1.06) contrast(0.92);
+  transition: filter 0.8s ease;
+}
+/* parchment veil — slightly warmer overlay over the map for an aged-paper feel */
+.map::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 100% 80% at 50% 50%, rgba(196, 149, 106, 0) 50%, rgba(110, 86, 52, 0.18) 100%),
+    linear-gradient(180deg, rgba(245, 238, 220, 0.06) 0%, rgba(110, 86, 52, 0.05) 100%);
+  mix-blend-mode: multiply;
+}
+/* cooperative gesture overlay — captures wheel until user holds Cmd/Ctrl */
+.map-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  cursor: default;
+  background: transparent;
+  transition: opacity 0.4s ease;
+}
+.map-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 22px;
+  transform: translateX(-50%);
+  z-index: 3;
+  pointer-events: none;
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: rgba(15, 14, 10, 0.78);
+  background: rgba(237, 232, 221, 0.9);
+  padding: 8px 16px;
+  border: 1px solid var(--rule);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.map-hint kbd {
+  font-family: var(--sans);
+  font-size: 11px;
+  background: rgba(15, 14, 10, 0.06);
+  padding: 1px 6px;
+  border: 1px solid rgba(15, 14, 10, 0.18);
+  margin: 0 4px;
+}
+.map:hover .map-hint { opacity: 1; }
+.map.cmd-held .map-overlay { opacity: 0; pointer-events: none; }
+.map.cmd-held .map-hint { opacity: 0; }
+
+/* ============================================================ */
+/* INQUIRIES (Darius solo on dark steel)                         */
+/* ============================================================ */
+.inquiries {
+  background: var(--steel);
+  padding: 140px 48px;
+}
+.inquiries-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+}
+.inquiries-label {
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--accent-light);
+  margin-bottom: 22px;
+}
+.inquiries-title {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(34px, 4vw, 50px);
+  color: rgba(237, 232, 221, 0.98);
+  margin-bottom: 14px;
+}
+.inquiries-title em { font-style: italic; }
+.inquiries-subtitle {
+  font-family: var(--body);
+  font-weight: 300;
+  font-size: 15.5px;
+  color: rgba(237, 232, 221, 0.55);
+  margin-bottom: 56px;
+  line-height: 1.65;
+}
+.inquiries-price {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 26px;
+  color: var(--accent-light);
+  margin-bottom: 56px;
+  letter-spacing: 0.005em;
+  font-variant-numeric: oldstyle-nums;
+}
+.agent-solo {
+  max-width: 540px;
+  margin: 0 auto 48px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 30px 38px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.02);
+  text-align: left;
+}
+.agent-photo {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: linear-gradient(135deg, #3D372D 0%, #5C5346 100%);
+  flex-shrink: 0;
+}
+.agent-photo img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: center 28%;
+}
+.agent-info { flex: 1; }
+.agent-name {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 22px;
+  color: rgba(237, 232, 221, 0.98);
+  margin-bottom: 4px;
+}
+.agent-title {
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: rgba(237, 232, 221, 0.45);
+  margin-bottom: 14px;
+}
+.agent-methods { display: flex; gap: 24px; flex-wrap: wrap; }
+.agent-method {
+  font-family: var(--body);
+  font-size: 13px;
+  color: rgba(237, 232, 221, 0.78);
+  transition: color 0.3s ease;
+}
+.agent-method:hover { color: var(--accent-light); }
+.agent-method-label {
+  display: block;
+  font-family: var(--sans);
+  font-size: 9px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: rgba(237, 232, 221, 0.35);
+  margin-bottom: 4px;
+}
+.inquiries-cta {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--steel);
+  background: rgba(237, 232, 221, 0.96);
+  padding: 18px 48px;
+  transition: background 0.4s ease, color 0.4s ease, letter-spacing 0.4s ease;
+}
+.inquiries-cta:hover {
+  background: var(--accent);
+  color: rgba(237, 232, 221, 0.98);
+  letter-spacing: 0.36em;
+}
+.inquiries-cta-arrow {
+  display: inline-block;
+  margin-left: 10px;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.inquiries-cta:hover .inquiries-cta-arrow {
+  transform: translateX(8px);
+}
+
+/* ============================================================ */
+/* FOOTER                                                        */
+/* ============================================================ */
+.footer {
+  position: relative;
+  padding: 72px 48px 56px;
+  background: var(--paper-tex);
+  border-top: 1px solid var(--rule);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+/* thin brass accent rule, centered above the footer text */
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 88px;
+  height: 1px;
+  background: var(--accent);
+  opacity: 0.7;
+}
+.footer-mark {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 18px;
+  color: var(--ink);
+}
+.footer-meta {
+  font-family: var(--body);
+  font-size: 11px;
+  font-weight: 300;
+  color: var(--ink-faint);
+  letter-spacing: 0.08em;
+  max-width: 640px;
+  text-align: right;
+}
+.footer-monogram {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 22px;
+  color: var(--accent-deep);
+  letter-spacing: 0.02em;
+  margin-left: 18px;
+  white-space: nowrap;
+}
+
+/* ============================================================ */
+/* LIGHTBOX                                                      */
+/* ============================================================ */
+.lightbox {
+  position: fixed; inset: 0;
+  z-index: 500;
+  background: rgba(15, 14, 10, 0.96);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.lightbox.open { display: flex; opacity: 1; }
+.lightbox img {
+  max-width: 90vw;
+  max-height: 86vh;
+  object-fit: contain;
+  transform: scale(0.96);
+  opacity: 0;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.4s ease;
+  box-shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.6);
+}
+.lightbox.open img { transform: scale(1); opacity: 1; }
+.lightbox-close {
+  position: absolute;
+  top: 28px; right: 36px;
+  background: none; border: none;
+  color: rgba(237, 232, 221, 0.88);
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  cursor: pointer;
+  font-family: var(--sans);
+  z-index: 510;
+  padding: 8px 14px;
+  transition: color 0.3s ease, letter-spacing 0.3s ease;
+}
+.lightbox-close:hover {
+  color: var(--accent-light);
+  letter-spacing: 0.36em;
+}
+.lightbox-counter {
+  position: absolute;
+  top: 28px; left: 36px;
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: rgba(237, 232, 221, 0.6);
+  z-index: 510;
+}
+.lightbox-counter em {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 17px;
+  letter-spacing: 0;
+  text-transform: none;
+  color: rgba(237, 232, 221, 0.95);
+  margin-right: 4px;
+  font-variant-numeric: tabular-nums;
+}
+.lightbox-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 56px; height: 56px;
+  border: 1px solid rgba(237, 232, 221, 0.32);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.04);
+  color: rgba(237, 232, 221, 0.88);
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 510;
+  transition: background 0.3s ease, border-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+.lightbox-arrow:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: var(--accent-light);
+  color: var(--accent-light);
+}
+.lightbox-prev { left: 32px; }
+.lightbox-next { right: 32px; }
+.lightbox-prev:hover { transform: translateY(-50%) translateX(-4px); }
+.lightbox-next:hover { transform: translateY(-50%) translateX(4px); }
+@media (max-width: 720px) {
+  .lightbox-arrow { width: 44px; height: 44px; }
+  .lightbox-prev { left: 12px; }
+  .lightbox-next { right: 12px; }
+  .lightbox-counter { left: 16px; top: 16px; }
+  .lightbox-close { right: 16px; top: 16px; }
+}
+
+/* ============================================================ */
+/* RESPONSIVE                                                    */
+/* ============================================================ */
+@media (max-width: 980px) {
+  .nav { padding: 18px 28px; }
+  .nav.scrolled { padding: 12px 28px; }
+  .nav-links, .nav-cta { display: none; }
+  .nav-toggle { display: flex; }
+  .hero-foot { left: 28px; right: 28px; bottom: 40px; }
+  .opening { padding: 120px 28px 80px; }
+  .stats { padding: 0 28px 96px; }
+  .stats-inner { grid-template-columns: repeat(2, 1fr); gap: 36px 24px; padding-top: 40px; }
+  .plate, .cinema, .location, .inquiries { padding-left: 28px; padding-right: 28px; }
+  .gallery-head { padding-left: 28px; padding-right: 28px; }
+  .gallery-track { padding-left: 28px; padding-right: 28px; }
+  .gallery-nav { padding-left: 28px; padding-right: 28px; }
+  .gallery-item.wide { width: 78vw; }
+  .gallery-item.tall { width: 60vw; }
+  .gallery-item.sq   { width: 70vw; }
+  .gallery-item.pano { width: 86vw; }
+  .split { padding: 24px 28px 96px; }
+  .split-inner, .split.reverse .split-inner { grid-template-columns: 1fr; gap: 40px; }
+  .split.reverse .split-text { order: 1; }
+  .split.reverse .split-image { order: 2; }
+  .split-image { aspect-ratio: 4/5; }
+  .split-image.split-image--wide { aspect-ratio: 3/2; }
+  .setting { padding: 100px 28px; }
+  .setting-stats { grid-template-columns: 1fr; gap: 24px; padding-top: 32px; }
+  .materials { padding: 96px 28px; }
+  .materials-inner { grid-template-columns: 1fr; gap: 40px; }
+  .swatches { grid-template-columns: 1fr; gap: 14px; }
+  .swatch-color { aspect-ratio: 21/9; }
+  .cinema-grid { grid-template-columns: 1fr; gap: 16px; }
+  .footer { flex-direction: column; align-items: flex-start; }
+  .footer-meta { text-align: left; }
+  .agent-solo { flex-direction: column; text-align: center; padding: 28px; }
+  .agent-info { text-align: center; }
+  .agent-methods { justify-content: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-mark">
+    <span class="loader-word"><span>25112</span></span>
+    <span class="loader-word"><span>SE&nbsp;17th</span></span>
+    <span class="loader-word"><span>Street</span></span>
+  </div>
+  <div class="loader-line"></div>
+</div>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <a class="nav-mark" href="#top">25112<em>&middot; Sammamish</em></a>
+  <ul class="nav-links">
+    <li><a href="#opening">Residence</a></li>
+    <li><a href="#great-room">Rooms</a></li>
+    <li><a href="#setting">Setting</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#cinema">On Film</a></li>
+    <li><a href="#location">Location</a></li>
+  </ul>
+  <a href="#inquiries" class="nav-cta">Private Inquiry</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose" aria-label="Close menu">&times;</button>
+  <a href="#opening">Residence</a>
+  <a href="#great-room">Rooms</a>
+  <a href="#setting">Setting</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#cinema">On Film</a>
+  <a href="#location">Location</a>
+  <a href="#inquiries">Inquire</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-media">
+    <img src="images/photos/hero-exterior.jpg" alt="The residence and detached garage on a clearing of cedar and Douglas fir">
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-foot">
+    <span class="label">Beaver Lake &middot; Sammamish, WA</span>
+    <div class="hero-foot-loc"><em>25112 SE 17th Street</em></div>
+  </div>
+</section>
+
+<!-- OPENING -->
+<section class="opening" id="opening">
+  <div class="opening-inner">
+    <div class="opening-addr">25112 SE 17th Street</div>
+    <h1 class="opening-title">A Northwest retreat,<br><em>in Beaver Lake</em>.</h1>
+    <p class="opening-body">Set on 2.53 wooded acres of cedar and Douglas fir, the home is built around a vaulted great room ringed in peaked glass, an extensively updated chef&rsquo;s kitchen and primary suite, and a wraparound deck that floats out into the trees.</p>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<section class="stats">
+  <div class="stats-inner">
+    <div>
+      <div class="stat-val"><em><span class="num" data-target="4098" data-decimals="0" data-format="comma">0</span></em></div>
+      <div class="stat-lbl">Square Feet</div>
+    </div>
+    <div>
+      <div class="stat-val"><em><span class="num" data-target="4" data-decimals="0">0</span></em></div>
+      <div class="stat-lbl">Bedrooms</div>
+    </div>
+    <div>
+      <div class="stat-val"><em><span class="num" data-target="3.5" data-decimals="1">0</span></em></div>
+      <div class="stat-lbl">Bathrooms</div>
+    </div>
+    <div>
+      <div class="stat-val"><em><span class="num" data-target="2.53" data-decimals="2">0</span></em></div>
+      <div class="stat-lbl">Wooded Acres</div>
+    </div>
+  </div>
+</section>
+
+<!-- PLATE 1: THE THRESHOLD (spiral wide entry) -->
+<section class="plate">
+  <div class="plate-inner">
+    <div class="plate-image">
+      <img src="images/photos/spiral-threshold.jpg" alt="Open double doors revealing the honey-wood spiral staircase inside">
+    </div>
+    <div class="plate-caption">A spiral, in honey wood.</div>
+  </div>
+</section>
+
+<!-- SPLIT 1: THE GREAT ROOM -->
+<section class="split" id="great-room">
+  <div class="split-inner">
+    <div class="split-text">
+      <span class="role">The Great Room</span>
+      <h2 class="italic-title"><em>Vaulted, in natural light through peaked glass.</em></h2>
+      <p class="body-text">The home rises beneath a vaulted ceiling and exposed beams, with a peaked wall of windows that opens the great room to the forest canopy on three sides. A green-stone hearth anchors the room, beam-mantled and lit.</p>
+      <p class="body-text">A spiral staircase carved in honey wood threads three full stories into the loft above. The kitchen sits a half-step beyond, walnut cabinetry quartzite-topped, with a substantial island and a galley pantry-bar that runs through to the dining room.</p>
+      <a href="#gallery" class="explore-link">See the great room <span class="explore-arrow">&rarr;</span></a>
+    </div>
+    <div class="split-image split-image--wide">
+      <img src="images/photos/08.jpg" alt="The vaulted great room with peaked window wall, exposed beams, spiral staircase, and stone hearth">
+    </div>
+  </div>
+</section>
+
+<!-- SPLIT 2: THE PRIMARY SUITE (reversed) -->
+<section class="split reverse" id="primary">
+  <div class="split-inner">
+    <div class="split-text">
+      <span class="role">The Primary Suite</span>
+      <h2 class="italic-title"><em>A new suite, set against the trees.</em></h2>
+      <p class="body-text">An extensively updated primary suite at the rear of the home opens through sliding glass onto a stand of cedars. The bed faces a stone-clad gas fireplace, with picture windows on each flank pulling in the trees.</p>
+      <p class="body-text">Through the dressing wall, a custom walk-in closet and a separate laundry. The spa bath holds a soaking tub set at the picture window, a frameless glass shower, and a walnut-veneer double vanity.</p>
+      <a href="#gallery" class="explore-link">See the primary <span class="explore-arrow">&rarr;</span></a>
+    </div>
+    <div class="split-image split-image--wide">
+      <img src="images/photos/20.jpg" alt="The primary bedroom with stone-clad fireplace, picture windows, and pendant lighting">
+    </div>
+  </div>
+</section>
+
+<!-- SETTING (between Primary Suite and the wraparound deck — breaks up the cream stretch) -->
+<section class="setting" id="setting">
+  <div class="setting-bg">
+    <img src="images/photos/aerial.jpg" alt="Aerial view of the residence set within 2.53 wooded acres on the Sammamish plateau">
+  </div>
+  <div class="setting-inner">
+    <div class="setting-eyebrow">The Setting</div>
+    <h2 class="setting-title">Where the forest <em>holds the residence</em>.</h2>
+    <p class="setting-body">2.53 wooded acres of Douglas fir and cedar above Beaver Lake. A private drive, a clearing for the home, and the trees on every side. Issaquah School District. Twelve minutes to I-90, twenty to Bellevue, thirty-five to Seattle.</p>
+    <div class="setting-stats">
+      <div>
+        <div class="setting-stat-val"><em><span class="num" data-target="2.53" data-decimals="2">0</span></em></div>
+        <div class="setting-stat-lbl">Wooded Acres</div>
+      </div>
+      <div>
+        <div class="setting-stat-val"><em><span class="num" data-target="12" data-decimals="0">0</span></em></div>
+        <div class="setting-stat-lbl">Min to I-90</div>
+      </div>
+      <div>
+        <div class="setting-stat-val"><em>Issaquah</em></div>
+        <div class="setting-stat-lbl">School District</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLATE 2: THE WRAPAROUND DECK -->
+<section class="plate">
+  <div class="plate-inner">
+    <div class="plate-image">
+      <img src="images/photos/03.jpg" alt="The wraparound deck looking out into the cedars at the rear of the residence">
+    </div>
+    <div class="plate-caption">A wraparound deck, set out into the trees.</div>
+  </div>
+</section>
+
+<!-- MATERIALS -->
+<section class="materials" id="materials">
+  <div class="materials-bg">
+    <img src="images/photos/06.jpg" alt="The green-stone hearth, honey-wood mantle, and walnut kitchen beyond">
+  </div>
+  <div class="materials-inner">
+    <div class="materials-text">
+      <span class="role">A Material Palette</span>
+      <h2 class="italic-title"><em>Honeywood cedar, quartzite, river stone.</em></h2>
+      <p class="body-text">Three materials carry the residence. Honeywood cedar runs the length of the vaulted ceilings and the spiral that rises through three stories. Quartzite tops the kitchen island and the primary vanities, veined and quiet. A green river-stone hearth anchors the great room, coursed floor to peak.</p>
+    </div>
+
+    <div class="swatches">
+      <div class="swatch">
+        <div class="swatch-color" style="--g: linear-gradient(135deg, #C28A55 0%, #A87341 55%, #6E4A26 100%);"></div>
+        <div class="swatch-meta">
+          <div class="swatch-name">Honeywood Cedar</div>
+          <div class="swatch-desc">Vaulted ceilings, beams, the spiral</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="--g: linear-gradient(135deg, #E5DAC5 0%, #BCAE94 55%, #877B62 100%);"></div>
+        <div class="swatch-meta">
+          <div class="swatch-name">Quartzite</div>
+          <div class="swatch-desc">Kitchen island, primary vanities</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="--g: linear-gradient(135deg, #6B7B6A 0%, #455746 55%, #2A352B 100%);"></div>
+        <div class="swatch-meta">
+          <div class="swatch-name">River Stone</div>
+          <div class="swatch-desc">The great room hearth</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="gallery-head">
+    <div>
+      <span class="role">A Visual Record</span>
+      <h2 class="italic-title"><em>Through the lens.</em></h2>
+    </div>
+    <div class="gallery-meta">
+      <span>Thirty-seven frames</span><br>
+      <span>Drag, swipe, or click to enlarge</span>
+    </div>
+  </div>
+  <div class="gallery-track" id="galleryTrack">
+    <!-- 37 photographer frames in MLS order — slots 02, 15, 39 omitted (no photographer source) -->
+    <div class="gallery-item pano"><img src="images/photos/00.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/01.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/03.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item sq"><img src="images/photos/04.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item sq"><img src="images/photos/05.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/06.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item sq"><img src="images/photos/07.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/08.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/09.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item sq"><img src="images/photos/10.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/11.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/12.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/13.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/14.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/16.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/17.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/18.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/19.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/20.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/21.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item sq"><img src="images/photos/22.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/23.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/24.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/25.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/26.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item sq"><img src="images/photos/27.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/28.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/29.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item sq"><img src="images/photos/30.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item sq"><img src="images/photos/31.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/32.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/33.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/34.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/35.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item wide"><img src="images/photos/36.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item pano"><img src="images/photos/37.jpg" alt="" loading="lazy" draggable="false"></div>
+    <div class="gallery-item pano"><img src="images/photos/38.jpg" alt="" loading="lazy" draggable="false"></div>
+  </div>
+  <div class="gallery-nav">
+    <button class="gallery-btn" id="gPrev" aria-label="Previous">&#8592;</button>
+    <span class="gallery-count"><span id="gIdx">1</span> / 37</span>
+    <button class="gallery-btn" id="gNext" aria-label="Next">&#8594;</button>
+  </div>
+</section>
+
+<!-- CINEMA -->
+<section class="cinema" id="cinema">
+  <div class="cinema-head">
+    <div>
+      <span class="role">On Film</span>
+      <h2 class="italic-title"><em>Two short films of the residence.</em></h2>
+    </div>
+    <div class="gallery-meta">
+      <span>Click to play</span><br>
+      <span>Sound on</span>
+    </div>
+  </div>
+  <div class="cinema-grid">
+    <div class="film" data-id="55BGPWww0Eo">
+      <img class="film-poster" src="images/photos/00.jpg" alt="Teaser film poster" draggable="false">
+      <div class="film-overlay"></div>
+      <div class="film-meta"><span class="film-meta-num">FILM I</span><span>Teaser</span></div>
+      <div class="film-foot">
+        <div class="film-title"><em>The Residence at Twilight</em></div>
+        <div class="film-runtime">0:30</div>
+      </div>
+      <button class="film-play" aria-label="Play teaser">&#9654;</button>
+      <div class="film-frame"></div>
+    </div>
+    <div class="film" data-id="OiQfdp82bY0">
+      <img class="film-poster" src="images/photos/08.jpg" alt="Walking tour film poster" draggable="false">
+      <div class="film-overlay"></div>
+      <div class="film-meta"><span class="film-meta-num">FILM II</span><span>Walking Tour</span></div>
+      <div class="film-foot">
+        <div class="film-title"><em>Through the Residence</em></div>
+        <div class="film-runtime">3:00</div>
+      </div>
+      <button class="film-play" aria-label="Play walking tour">&#9654;</button>
+      <div class="film-frame"></div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="location" id="location">
+  <div class="location-inner">
+    <div class="location-head">
+      <span class="role">Location</span>
+      <h2 class="italic-title"><em>On the Sammamish plateau, above Beaver Lake.</em></h2>
+    </div>
+    <div class="location-text">
+      <p class="body-text">Set on the Sammamish plateau just above Beaver Lake, the residence is twelve minutes by car from I-90 and the Issaquah corridor, twenty from Bellevue, thirty-five from Seattle. Issaquah School District: Discover Elementary, Beaver Lake Middle, Skyline High. The neighborhood is private and wooded, set back from the street by its own drive.</p>
+    </div>
+    <div class="map" id="map">
+      <iframe
+        src="https://www.openstreetmap.org/export/embed.html?bbox=-122.0469%2C47.5762%2C-122.0149%2C47.5962&amp;layer=mapnik&amp;marker=47.5862%2C-122.0309"
+        title="Map of 25112 SE 17th Street, Sammamish"
+        loading="lazy"></iframe>
+      <div class="map-overlay" aria-hidden="true"></div>
+      <div class="map-hint">Hold <kbd id="mapHintKey">&#8984;</kbd> to interact</div>
+    </div>
+  </div>
+</section>
+
+<!-- INQUIRIES -->
+<section class="inquiries" id="inquiries">
+  <div class="inquiries-inner">
+    <div class="inquiries-label">Private Inquiry</div>
+    <h2 class="inquiries-title"><em>By private appointment.</em></h2>
+    <p class="inquiries-subtitle">A residence best experienced in person, on the deck at twilight, in the cedars.</p>
+    <p class="inquiries-price"><em>Offered at $2,246,000</em></p>
+
+    <div class="agent-solo">
+      <div class="agent-photo">
+        <img src="images/darius-cincys.jpg" alt="Darius Cincys" loading="lazy">
+      </div>
+      <div class="agent-info">
+        <div class="agent-name">Darius Cincys</div>
+        <div class="agent-title">Luxury Property Specialist &middot; Coldwell Banker Bain</div>
+        <div class="agent-methods">
+          <a href="tel:2066368550" class="agent-method">
+            <span class="agent-method-label">Phone</span>206.636.8550
+          </a>
+          <a href="mailto:darius.cincys@cbrealty.com" class="agent-method">
+            <span class="agent-method-label">Email</span>darius.cincys@cbrealty.com
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <a href="mailto:darius.cincys@cbrealty.com?subject=Private%20Showing%20-%2025112%20SE%2017th%20Street" class="inquiries-cta">Request Private Showing<span class="inquiries-cta-arrow">&rarr;</span></a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-mark"><em>25112 SE 17th</em></div>
+  <div class="footer-meta">25112 SE 17th Street, Sammamish, Washington 98075 &middot; MLS #2470594 &middot; 2025 Taxes $13,737 &middot; Exclusive representation by Darius Cincys, Coldwell Banker Bain. All information deemed reliable but not guaranteed. Equal Housing Opportunity.</div>
+  <div class="footer-monogram"><em>D.C.</em></div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-counter"><em><span id="lightboxIdx">1</span></em><span id="lightboxTotal">/ 37</span></div>
+  <button class="lightbox-close" id="lightboxClose">Close</button>
+  <button class="lightbox-arrow lightbox-prev" id="lightboxPrev" aria-label="Previous">&#8592;</button>
+  <img id="lightboxImg" src="" alt="">
+  <button class="lightbox-arrow lightbox-next" id="lightboxNext" aria-label="Next">&#8594;</button>
+</div>
+
+<script>
+  // always start at the top on reload / direct load — never restore the previous scroll position
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  window.scrollTo(0, 0);
+  window.addEventListener('beforeunload', () => window.scrollTo(0, 0));
+
+  // loader hide on DOMContentLoaded + 1.7s
+  (function() {
+    const loader = document.getElementById('loader');
+    const hero = document.querySelector('.hero');
+    const reveal = () => {
+      hero.classList.add('in-view');
+      loader.classList.add('done');
+      setTimeout(() => loader.classList.add('gone'), 1100);
+    };
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', () => setTimeout(reveal, 1700));
+    } else {
+      setTimeout(reveal, 1700);
+    }
+  })();
+
+  // nav scroll state
+  const nav = document.getElementById('nav');
+  const onScroll = () => {
+    if (window.scrollY > 60) nav.classList.add('scrolled');
+    else nav.classList.remove('scrolled');
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // mobile menu
+  const navToggle = document.getElementById('navToggle');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const mobileClose = document.getElementById('mobileClose');
+  navToggle.addEventListener('click', () => mobileMenu.classList.add('open'));
+  mobileClose.addEventListener('click', () => mobileMenu.classList.remove('open'));
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.remove('open')));
+
+  // scroll-reveal
+  document.querySelectorAll('.italic-title, .role, .opening-title, .opening-body, .opening-addr, .setting-title, .setting-eyebrow, .setting-body, .inquiries-title, .inquiries-subtitle, .inquiries-price, .body-text').forEach(el => {
+    if (el.closest('.hero, .loader, .nav, .mobile-menu')) return;
+    el.classList.add('reveal');
+  });
+  const revealObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); revealObs.unobserve(e.target); }
+    });
+  }, { threshold: 0.18, rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+
+  // setting backdrop scale on enter view
+  const settingObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in-view'); settingObs.unobserve(e.target); }
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.setting, .materials').forEach(el => settingObs.observe(el));
+
+  // nav active state — highlight the link for the section currently in view
+  const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
+  const navMap = new Map();
+  navLinks.forEach(a => {
+    const id = a.getAttribute('href').slice(1);
+    const sec = document.getElementById(id);
+    if (sec) navMap.set(sec, a);
+  });
+  // also track nearest related anchor for sections that share an id-region
+  const sectionAliases = {
+    'great-room': ['great-room', 'primary'], // "Rooms" link covers both splits
+  };
+  const navObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      let link = navMap.get(e.target);
+      if (!link) {
+        for (const [linkId, ids] of Object.entries(sectionAliases)) {
+          if (ids.includes(e.target.id)) { link = document.querySelector('.nav-links a[href="#' + linkId + '"]'); break; }
+        }
+      }
+      if (!link) return;
+      navLinks.forEach(a => a.classList.remove('active'));
+      link.classList.add('active');
+    });
+  }, { rootMargin: '-30% 0px -60% 0px' });
+  ['opening', 'great-room', 'primary', 'setting', 'gallery', 'cinema', 'location'].forEach(id => {
+    const sec = document.getElementById(id);
+    if (sec) navObs.observe(sec);
+  });
+
+  // map: cooperative gesture handling — hold Cmd (Mac) or Ctrl (PC/Win) to interact
+  (function() {
+    const map = document.getElementById('map');
+    if (!map) return;
+    const overlay = map.querySelector('.map-overlay');
+    const isMac = /Mac|iPad|iPhone|iPod/.test(navigator.platform);
+    const modKey = isMac ? 'metaKey' : 'ctrlKey';
+    const hintKey = document.getElementById('mapHintKey');
+    if (hintKey && !isMac) hintKey.textContent = 'Ctrl';
+
+    function syncMod(e) {
+      if (e[modKey]) map.classList.add('cmd-held');
+      else map.classList.remove('cmd-held');
+    }
+    // keyboard state when document has focus
+    document.addEventListener('keydown', syncMod);
+    document.addEventListener('keyup', syncMod);
+    // mouse-event-based sync: any pointer activity over the overlay carries modifier state,
+    // so we can keep cmd-held accurate even after the iframe has stolen keyboard focus.
+    // (We listen on overlay because while cmd is held the overlay is pointer-events:none,
+    //  so these handlers cover the "approaching the map" path; once interacting, the
+    //  cmd-held class persists until mouseleave.)
+    ['mouseenter', 'mousemove', 'mousedown'].forEach(evt =>
+      overlay.addEventListener(evt, syncMod)
+    );
+    overlay.addEventListener('wheel', syncMod, { passive: true });
+    // when cursor leaves the map region entirely, reset state (covers cmd-released-while-inside-iframe)
+    map.addEventListener('mouseleave', () => map.classList.remove('cmd-held'));
+  })();
+
+  // count-up stats in setting and main stats bar
+  function formatNum(n, d) {
+    return Number(n).toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+  }
+  function animateNum(el) {
+    const target = parseFloat(el.dataset.target);
+    const decimals = parseInt(el.dataset.decimals || '0', 10);
+    const duration = 1500;
+    const start = performance.now();
+    function tick(now) {
+      const t = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - t, 3);
+      el.textContent = formatNum(target * eased, decimals);
+      if (t < 1) requestAnimationFrame(tick);
+      else el.textContent = formatNum(target, decimals);
+    }
+    requestAnimationFrame(tick);
+  }
+  const statObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) animateNum(e.target);
+      else e.target.textContent = '0';
+    });
+  }, { threshold: 0.4 });
+  document.querySelectorAll('.setting-stat-val .num, .stat-val .num').forEach(el => statObs.observe(el));
+
+  // gallery: direct drag with momentum glide on release, arrows, counter, lightbox on click
+  const track = document.getElementById('galleryTrack');
+  const gItems = track.querySelectorAll('.gallery-item');
+  const gIdx = document.getElementById('gIdx');
+  // suppress native image-drag — otherwise the browser's drag-and-drop steals our mousemove
+  track.addEventListener('dragstart', e => e.preventDefault());
+
+  let drag = false, didDrag = false;
+  let dragStartX = 0, dragStartScroll = 0;
+  let lastMoveX = 0, lastMoveTime = 0;
+  let velocity = 0;
+  let momentumRaf = null;
+
+  function momentumTick() {
+    if (Math.abs(velocity) < 0.4) {
+      momentumRaf = null;
+      return;
+    }
+    const next = track.scrollLeft + velocity;
+    const max = track.scrollWidth - track.clientWidth;
+    if (next < 0) { track.scrollLeft = 0; velocity = 0; momentumRaf = null; return; }
+    if (next > max) { track.scrollLeft = max; velocity = 0; momentumRaf = null; return; }
+    track.scrollLeft = next;
+    velocity *= 0.93;
+    momentumRaf = requestAnimationFrame(momentumTick);
+  }
+
+  track.addEventListener('mousedown', e => {
+    drag = true;
+    didDrag = false;
+    dragStartX = e.pageX;
+    dragStartScroll = track.scrollLeft;
+    lastMoveX = e.pageX;
+    lastMoveTime = performance.now();
+    velocity = 0;
+    if (momentumRaf) { cancelAnimationFrame(momentumRaf); momentumRaf = null; }
+    track.classList.add('is-dragging');
+  });
+  track.addEventListener('mousemove', e => {
+    if (!drag) return;
+    e.preventDefault();
+    if (Math.abs(e.pageX - dragStartX) > 4) didDrag = true;
+    // direct 1:1 manipulation — cursor stays glued to the photo
+    track.scrollLeft = dragStartScroll - (e.pageX - dragStartX) * 1.2;
+    // velocity tracking for momentum on release
+    const now = performance.now();
+    const dt = now - lastMoveTime;
+    if (dt > 0 && dt < 80) {
+      velocity = -(e.pageX - lastMoveX) / dt * 16;
+    }
+    lastMoveX = e.pageX;
+    lastMoveTime = now;
+  });
+  const endDrag = () => {
+    if (!drag) return;
+    drag = false;
+    track.classList.remove('is-dragging');
+    // glide-out momentum
+    velocity *= 1.2;
+    if (Math.abs(velocity) > 0.5 && !momentumRaf) {
+      momentumRaf = requestAnimationFrame(momentumTick);
+    }
+  };
+  track.addEventListener('mouseup', endDrag);
+  track.addEventListener('mouseleave', endDrag);
+  window.addEventListener('mouseup', endDrag);
+
+  document.getElementById('gPrev').addEventListener('click', () => track.scrollBy({ left: -560, behavior: 'smooth' }));
+  document.getElementById('gNext').addEventListener('click', () => track.scrollBy({ left: 560, behavior: 'smooth' }));
+
+  track.addEventListener('scroll', () => {
+    const c = track.scrollLeft + track.clientWidth / 2;
+    let ci = 0, md = Infinity;
+    gItems.forEach((it, i) => {
+      const d = Math.abs(it.offsetLeft + it.clientWidth / 2 - c - track.offsetLeft);
+      if (d < md) { md = d; ci = i; }
+    });
+    gIdx.textContent = ci + 1;
+  }, { passive: true });
+
+  // gallery lightbox with prev/next + keyboard nav + counter
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxClose = document.getElementById('lightboxClose');
+  const lightboxPrev = document.getElementById('lightboxPrev');
+  const lightboxNext = document.getElementById('lightboxNext');
+  const lightboxIdx = document.getElementById('lightboxIdx');
+  const lightboxTotal = document.getElementById('lightboxTotal');
+  let lbIndex = 0;
+  const lbTotal = gItems.length;
+  lightboxTotal.textContent = '/ ' + lbTotal;
+
+  function showLb(i) {
+    lbIndex = (i + lbTotal) % lbTotal;
+    const img = gItems[lbIndex].querySelector('img');
+    lightboxImg.src = img.src;
+    lightboxImg.alt = img.alt || '';
+    lightboxIdx.textContent = lbIndex + 1;
+    lightbox.classList.add('open');
+  }
+  function closeLb() { lightbox.classList.remove('open'); }
+  function prevLb() { showLb(lbIndex - 1); }
+  function nextLb() { showLb(lbIndex + 1); }
+
+  gItems.forEach((g, i) => {
+    g.addEventListener('click', () => {
+      if (didDrag) return;
+      showLb(i);
+    });
+  });
+  // click outside the image (the dim background) closes; clicks on arrows/counter/img don't
+  lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLb(); });
+  lightboxClose.addEventListener('click', e => { e.stopPropagation(); closeLb(); });
+  lightboxPrev.addEventListener('click', e => { e.stopPropagation(); prevLb(); });
+  lightboxNext.addEventListener('click', e => { e.stopPropagation(); nextLb(); });
+  document.addEventListener('keydown', e => {
+    if (!lightbox.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLb();
+    else if (e.key === 'ArrowLeft') prevLb();
+    else if (e.key === 'ArrowRight') nextLb();
+  });
+
+  // films: click poster → swap to YouTube iframe with autoplay + sound
+  document.querySelectorAll('.film').forEach(film => {
+    film.addEventListener('click', () => {
+      if (film.classList.contains('playing')) return;
+      const id = film.dataset.id;
+      const frame = film.querySelector('.film-frame');
+      frame.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&modestbranding=1&playsinline=1" title="Film" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
+      film.classList.add('playing');
+    });
+  });
+
+  // magnetic tilt on swatches
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && window.matchMedia('(hover: hover)').matches) {
+    const TILT_MAX = 14;
+    const lerp = (a, b, t) => a + (b - a) * t;
+    document.querySelectorAll('.swatch-color').forEach(swatch => {
+      let tx = 0, ty = 0, cx = 0, cy = 0, raf = null;
+      const animate = () => {
+        cx = lerp(cx, tx, 0.20);
+        cy = lerp(cy, ty, 0.20);
+        swatch.style.setProperty('--tx', cx.toFixed(2) + 'deg');
+        swatch.style.setProperty('--ty', cy.toFixed(2) + 'deg');
+        if (Math.abs(tx - cx) > 0.05 || Math.abs(ty - cy) > 0.05) {
+          raf = requestAnimationFrame(animate);
+        } else {
+          swatch.style.setProperty('--tx', tx.toFixed(2) + 'deg');
+          swatch.style.setProperty('--ty', ty.toFixed(2) + 'deg');
+          raf = null;
+        }
+      };
+      swatch.addEventListener('mousemove', e => {
+        const r = swatch.getBoundingClientRect();
+        const dx = (e.clientX - r.left) / r.width - 0.5;
+        const dy = (e.clientY - r.top) / r.height - 0.5;
+        tx = -dy * TILT_MAX;
+        ty = dx * TILT_MAX;
+        if (!raf) raf = requestAnimationFrame(animate);
+      });
+      swatch.addEventListener('mouseleave', () => {
+        tx = 0; ty = 0;
+        if (!raf) raf = requestAnimationFrame(animate);
+      });
+    });
+  }
+</script>
+
+</body>
+</html>
